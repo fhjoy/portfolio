@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "status": "passing",
-  "updatedAt": "2026-10-18T08:24:36.497Z",
-  "commit": "b042ac3",
+  "updatedAt": "2026-12-26T11:13:53.765Z",
+  "commit": "9843388",
   "runs": 6,
   "pages": 2,
   "scores": {
-    "performance": 99,
+    "performance": 98,
     "accessibility": 100,
     "bestPractices": 100,
     "seo": 100
