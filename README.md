@@ -21,7 +21,7 @@ The portfolio provides carefully written German and English experiences and incl
 
 | Evidence                              |                  Result |
 | ------------------------------------- | ----------------------: |
-| Professional web development          |                4+ years |
+| Professional web development          |                5+ years |
 | Deutsche Telekom projects             |                     20+ |
 | Partner websites                      |                     17+ |
 | Reusable UI components                |                     30+ |
