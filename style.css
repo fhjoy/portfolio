@@ -2203,8 +2203,7 @@ body.dialog-open {
 }
 
 .privacy-notice {
-  max-width: 920px;
-  margin: 1.5rem auto 0;
+  min-width: 0;
   border-top: 1px solid var(--border);
   padding-top: 1rem;
 }
@@ -2272,11 +2271,6 @@ body.dialog-open {
   max-width: 1100px;
   margin: 1.5rem auto 0;
 }
-.privacy-notice {
-  min-width: 0;
-  max-width: none;
-  margin: 0;
-}
 .privacy-notice__content {
   overflow-wrap: anywhere;
 }
@@ -2285,6 +2279,9 @@ body.dialog-open {
    RESPONSIVE
    ============================================================ */
 @media (max-width: 900px) {
+  .legal-notices {
+    grid-template-columns: 1fr;
+  }
   .hero {
     flex-direction: column-reverse;
     text-align: center;
