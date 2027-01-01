@@ -2252,12 +2252,14 @@
               <h3>4. Audience measurement and visitor counter with GoatCounter</h3>
               <p>
                 I use GoatCounter, a service operated by Martin Tournoij in
-                Ireland, for privacy-conscious audience measurement.
-                According to the provider, data is stored on servers operated
-                by Hetzner Online GmbH in Germany and Finland. The tracking
-                script is loaded only on the published website and only when
-                your browser does not signal Global Privacy Control or
-                Do Not Track.
+                Ireland, for audience measurement. According to the provider,
+                data is stored on servers operated by Hetzner Online GmbH in
+                Germany and Finland. The tracking script and the separate
+                total-counter request run only on the published website and
+                only when your browser does not signal Global Privacy Control
+                or Do Not Track. When either signal is enabled, no requests
+                are sent to GoatCounter and the visitor counter remains
+                hidden.
               </p>
               <p>
                 The statistics may include the page visited, hour or day,
@@ -2272,14 +2274,15 @@
                 for up to 30 days according to the provider.
               </p>
               <p>
-                Separately, the website requests the public aggregate total
-                from GoatCounter to display the overall visit count in the
-                footer. This counter request is made even when Global Privacy
-                Control or Do Not Track is enabled. No credentials or referrer
-                are sent with this request. Technically necessary connection
-                data is still processed to provide the response. Optional
-                storage of individual, precisely timestamped page views is
-                disabled in the configuration intended for this website.
+                When neither privacy signal is enabled, the website also
+                requests the public aggregate total from GoatCounter to display
+                the overall visit count in the footer. No credentials or
+                referrer are sent with this request (the request uses the
+                „no-referrer“ policy). Technically necessary connection data
+                is still processed to provide the response. GoatCounter also
+                offers optional storage of individual page views. Whether this
+                feature is enabled for this website depends on the account
+                setting and should be checked there.
               </p>
               <p>
                 The legal basis for audience measurement and displaying the
