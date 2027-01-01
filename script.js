@@ -435,12 +435,17 @@ document.addEventListener("DOMContentLoaded", () => {
     document.body.append(analyticsScript);
   }
 
-  // Reading the public aggregate does not track the current visitor, so the
-  // visible total remains available when Do Not Track is enabled.
+  // Do not contact GoatCounter at all when the visitor has enabled
+  // Global Privacy Control or Do Not Track.
   const visitorCounter = document.getElementById("visitorCounter");
   const visitorCount = document.getElementById("visitorCount");
 
-  if (visitorCounter && visitorCount) {
+  if (
+    !privacySignalEnabled &&
+    isLivePortfolio &&
+    visitorCounter &&
+    visitorCount
+  ) {
     fetch("https://fhjoy.goatcounter.com/counter/TOTAL.json", {
       credentials: "omit",
       referrerPolicy: "no-referrer",
