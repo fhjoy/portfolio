@@ -2256,13 +2256,16 @@
 
               <h3>4. Reichweitenmessung und Besucherzähler mit GoatCounter</h3>
               <p>
-                Für eine datensparsame Reichweitenmessung verwende ich
-                GoatCounter, einen Dienst von Martin Tournoij in Irland.
-                Nach Angaben des Anbieters werden die Daten auf Servern der
-                Hetzner Online GmbH in Deutschland und Finnland gespeichert.
-                Das Tracking-Skript wird nur auf der veröffentlichten Website
-                geladen und nur dann, wenn Ihr Browser weder Global Privacy
-                Control noch Do Not Track signalisiert.
+                Für die Reichweitenmessung verwende ich GoatCounter, einen
+                Dienst von Martin Tournoij in Irland. Nach Angaben des
+                Anbieters werden die Daten auf Servern der Hetzner Online GmbH
+                in Deutschland und Finnland gespeichert. Das Tracking-Skript
+                und die separate Anfrage für den Gesamtzähler werden nur auf
+                der veröffentlichten Website ausgeführt und nur dann, wenn
+                Ihr Browser weder Global Privacy Control noch Do Not Track
+                signalisiert. Bei einem dieser Signale werden keine Anfragen
+                an GoatCounter gesendet; der Besucherzähler bleibt dann
+                ausgeblendet.
               </p>
               <p>
                 Bei einer Zählung können insbesondere die aufgerufene Seite,
@@ -2279,17 +2282,17 @@
                 können laut Anbieter bis zu 30 Tage fortbestehen.
               </p>
               <p>
-                Zusätzlich fragt die Website den öffentlichen Gesamtzähler
+                Wenn keine der genannten Datenschutzsignale aktiviert ist,
+                fragt die Website zusätzlich den öffentlichen Gesamtzähler
                 bei GoatCounter ab, um die Gesamtzahl der Besuche im Footer
-                anzuzeigen. Diese reine Zählerabfrage erfolgt auch dann,
-                wenn Global Privacy Control oder Do Not Track aktiviert ist.
-                Dabei werden keine Zugangsdaten (Credentials) und kein
-                Referrer mitgesendet. Für die Verbindung zum GoatCounter-Server
-                werden dennoch technisch erforderliche Verbindungsdaten
-                verarbeitet. Die optionale Speicherung einzelner,
-                zeitgenau zuordenbarer Seitenaufrufe ist laut der für diese
-                Website vorgesehenen Konfiguration deaktiviert.
-              </p>
+                anzuzeigen. Dabei werden keine Zugangsdaten (Credentials) und
+                aufgrund der Einstellung „no-referrer“ kein Referrer
+                mitgesendet. Für die Verbindung zum GoatCounter-Server werden
+                dennoch technisch erforderliche Verbindungsdaten verarbeitet.
+                GoatCounter bietet außerdem eine optionale Speicherung
+                einzelner Seitenaufrufe an. Ob diese Funktion für diese Website
+                aktiviert ist, hängt von der Kontoeinstellung ab und sollte
+                dort geprüft werden.
               <p>
                 Rechtsgrundlage für die Reichweitenmessung und Anzeige des
                 Gesamtzählers ist mein berechtigtes Interesse an der
