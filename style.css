@@ -2615,3 +2615,21 @@ body.dialog-open {
     animation: none !important;
   }
 }
+
+
+/* Legal links in the footer */
+.footer__legal-links {
+  display: block;
+  margin-top: .35rem;
+  font-size: .75rem;
+}
+.footer__legal-links a {
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--transition);
+}
+.footer__legal-links a:hover,
+.footer__legal-links a:focus-visible {
+  color: var(--accent);
+}
